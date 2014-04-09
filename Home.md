@@ -7,3 +7,9 @@ Basic options of the OsmSharpDataProcessor are:
 - Writing to Redis DB.
 - Creating and writing OsmSharp-vector format file for rendering.
 - Creating and writing OsmSharp-routing format file.
+
+## Usage
+
+Basic example converting from OSM-PBF to OSM-XML:
+
+`--read-pbf somefile.xml.pbf --write-xml somefile.osm`
