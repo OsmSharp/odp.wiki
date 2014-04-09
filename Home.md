@@ -13,19 +13,19 @@ Basic options of the OsmSharpDataProcessor are:
 
 Basic example converting from OSM-PBF to OSM-XML:
 
-`--read-pbf somefile.xml.pbf --write-xml somefile.osm`
+`odp --read-pbf somefile.xml.pbf --write-xml somefile.osm`
 
 Merge two files together:
 
-`--read-pbf somefile1.osm.pbf --read-xml somefile2.osm --merge --write-xml somefilemerged.osm`
+`odp --read-pbf somefile1.osm.pbf --read-xml somefile2.osm --merge --write-xml somefilemerged.osm`
 
 Create OsmSharp-vector file from an OSM-XML file and a MapCSS file. The cutoffs are zoom-levels that are used to index the data. Use zoom levels in ranges that will be used when viewed.
 
-`--read-xml somefile.osm --write-scene scene=somefile.map css=somefile.mapcss cutoffs=16,13,10`
+`odp --read-xml somefile.osm --write-scene scene=somefile.map css=somefile.mapcss cutoffs=16,13,10`
 
 Create OsmSharp-routing file from an OSM-XML file. Types can be 'simple' meaning that the routing graph will remain as-is while 'contracted' means the routing graph will be optimized and indexed for (mostly) mobile use.
 
-`--read-xml somefile.osm --write-graph graph=somefile.routing type=contracted format=mobile`
+`odp --read-xml somefile.osm --write-graph graph=somefile.routing type=contracted format=mobile`
 
 ## Download
 
