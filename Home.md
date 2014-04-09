@@ -3,6 +3,7 @@ OsmSharpDataProcessor is a simple tool that exposes some of OsmSharp's functiona
 Basic options of the OsmSharpDataProcessor are:
 - Reading/writing OSM-XML (.osm).
 - Reading OSM-PBF (.osm.pbf).
+- Merging multiple sources.
 - Writing to SQLite DB.
 - Writing to Redis DB.
 - Creating and writing OsmSharp-vector format file for rendering.
@@ -17,3 +18,7 @@ Basic example converting from OSM-PBF to OSM-XML:
 Create OsmSharp-vector file from an OSM-XML file and a MapCSS file. The cutoffs are zoom-levels that are used to index the data. Use zoom levels in ranges that will be used when viewed.
 
 `--read-xml somefile.osm --write-scene scene=somefile.map css=somefile.mapcss cutoffs=16,13,10`
+
+Create OsmSharp-routing file from an OSM-XML file. Types can be 'simple' meaning that the routing graph will remain as-is while 'contracted' means the routing graph will be optimized and indexed for (mostly) mobile use.
+
+`--read-xml somefile.osm --write-graph graph=somefile.routing type=contracted format=mobile`
