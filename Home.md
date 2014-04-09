@@ -14,6 +14,6 @@ Basic example converting from OSM-PBF to OSM-XML:
 
 `--read-pbf somefile.xml.pbf --write-xml somefile.osm`
 
-> Create OsmSharp-vector file from an OSM-XML file and a MapCSS file. The cutoffs are zoom-level that are used to index the data. Use zoom levels in ranges that the data will be viewed.
+Create OsmSharp-vector file from an OSM-XML file and a MapCSS file. The cutoffs are zoom-level that are used to index the data. Use zoom levels in ranges that the data will be viewed.
 
 `--read-xml somefile.osm --write-scene scene=somefile.map css=somefile.mapcss cutoffs=16,13,10`
