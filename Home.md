@@ -25,7 +25,7 @@ Create OsmSharp-vector file from an OSM-XML file and a MapCSS file. The cutoffs 
 
 Create OsmSharp-routing file from an OSM-XML file. Types can be 'simple' meaning that the routing graph will remain as-is while 'contracted' means the routing graph will be optimized and indexed for (mostly) mobile use.
 
-`odp --read-xml somefile.osm --write-graph graph=somefile.routing type=contracted format=mobile`
+`odp --read-xml somefile.osm --write-graph graph=somefile.routing type=contracted`
 
 ## Download
 
