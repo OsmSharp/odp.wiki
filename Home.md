@@ -68,6 +68,18 @@ Example: `... --write-pbf somefile.osm.pbf`
 
 Writes progress information to the console containing the #nodes/ways/relations begin streamed per second.
 
+####  --bounding-polygon
+
+Filters the OSM-data by polygon and keeps all nodes inside the given polygon, all ways that have at least one node inside and all relations that have at least one member inside or way with a used node.
+
+- (default): The .poly file to use for filtering.
+
+####  --bounding-geojson
+
+Filters the OSM-data by polygon and keeps all nodes inside the polygon found in the given GeoJSON file, all ways that have at least one node inside and all relations that have at least one member inside or way with a used node.
+
+- (default): The GeoJSON file to use for filtering.
+
 ### Read/write/create routing data
 
 #### --create-routerdb
