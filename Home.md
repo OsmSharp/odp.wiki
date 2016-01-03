@@ -45,3 +45,19 @@ Write an OSM-data stream to and OSM-XML file.
 - (default): The path to the OSM-XML file to write to.
 
 Example: `--write-xml somefile.osm`
+
+#### --read-pbf
+
+Reads an OSM-PBF file and converts to to an OSM-data stream.
+
+- (default): The path to the OSM-PBF file to read from.
+
+Example: `--read-pbf somefile.osm.pbf`
+
+#### --write-pbf
+
+Write an OSM-data stream to and OSM-PBF file.
+
+- (default): The path to the OSM-PBF file to write to.
+
+Example: `--write-pbf somefile.osm.pbf`
