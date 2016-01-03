@@ -1,15 +1,14 @@
-OsmSharpDataProcessor is a simple tool that exposes some of OsmSharp's functionality and that acts as a tool to process OpenSteetMap-data to work better with OsmSharp.
+ODP is a simple tool that exposes some of OsmSharp's functionality to act as a CLI tool to process OpenSteetMap-data.
 
-Basic options of the OsmSharpDataProcessor are:
+Basic supported features are:
+
 - Reading/writing OSM-XML (.osm).
-- Reading OSM-PBF (.osm.pbf).
+- Reading/writing OSM-PBF (.osm.pbf).
 - Merging multiple sources.
-- Writing to SQLite DB.
-- Writing to Redis DB.
-- Creating and writing OsmSharp-vector format file for rendering.
 - Creating and writing OsmSharp-routing format file.
+- Creating routable shapefiles based on OSM-data.
 
-## Usage
+## Usage by example
 
 Basic example converting from OSM-PBF to OSM-XML:
 
@@ -17,15 +16,11 @@ Basic example converting from OSM-PBF to OSM-XML:
 
 Merge two files together:
 
-`odp --read-pbf somefile1.osm.pbf --read-xml somefile2.osm --merge --write-xml somefilemerged.osm`
+`odp --read-pbf somefile1.osm.pbf --read-xml somefile2.osm --merge --write-pbf somefilemerged.osm.pbf`
 
-Create OsmSharp-vector file from an OSM-XML file and a MapCSS file. The cutoffs are zoom-levels that are used to index the data. Use zoom levels in ranges that will be used when viewed.
+Create OsmSharp-routing file from an OSM-XML file, in this case for cars only:
 
-`odp --read-xml somefile.osm --write-scene scene=somefile.map css=somefile.mapcss cutoffs=16,13,10`
-
-Create OsmSharp-routing file from an OSM-XML file. Types can be 'simple' meaning that the routing graph will remain as-is while 'contracted' means the routing graph will be optimized and indexed for (mostly) mobile use.
-
-`odp --read-xml somefile.osm --write-graph graph=somefile.routing type=contracted`
+`odp --read-pbf someregion.osm.pbf --create-routerdb vehicles=car --contract car --write-routerdb someregion.c.cf.routing`
 
 ## Download
 
