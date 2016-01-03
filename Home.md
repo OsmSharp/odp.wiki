@@ -70,7 +70,7 @@ Example: `--write-pbf somefile.osm.pbf`
 
 Creates a routerdb using the current OSM-data stream for the given vehicles.
 
-- vehicles: The vehicles to create the router db for. Any comma-seperated list of vehicles is acceptable in addition to some helpers like 'motorvehicles' and 'all'.
+- vehicles: The vehicles to create the router db for. Any comma-seperated list of vehicles is acceptable in addition to some helpers like `motorvehicles` and `all`.
 
 Example: `--read-pbf somefile.osm.pbf --create-routerdb vehicles=all`
 
