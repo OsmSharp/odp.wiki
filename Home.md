@@ -82,3 +82,10 @@ Writes a routerdb to disk in a format that can be loaded later by OsmSharp or by
 
 Example: `... --write-routerdb somefile.routing`
 
+#### --read-routerdb
+
+Reads a routerdb from disk.
+
+- (default): The file to read the routerdb from.
+
+Example: `--read-routerdb somefile.routing.`
