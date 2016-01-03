@@ -24,7 +24,7 @@ Create OsmSharp-routing file from an OSM-XML file, in this case for cars only:
 
 ## Download
 
-** This documentation is for the latest beta-release **
+**This documentation is for the latest beta-release**
 
 Download the latest daily build [here](ftp://build.osmsharp.com/builds/odp/).
 
