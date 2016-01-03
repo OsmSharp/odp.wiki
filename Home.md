@@ -89,3 +89,12 @@ Reads a routerdb from disk.
 - (default): The file to read the routerdb from.
 
 Example: `--read-routerdb somefile.routing ...`
+
+#### --contract
+
+Adds a contracted version of the routing network to the router db.
+
+- (default): The vehicle to contract for. Only one individual vehicle is allowed.
+
+Example: `--contract car`
+
