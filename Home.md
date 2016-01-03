@@ -71,6 +71,9 @@ Example: `... --write-pbf somefile.osm.pbf`
 Creates a routerdb using the current OSM-data stream for the given vehicles.
 
 - vehicles: The vehicles to create the router db for. Any comma-seperated list of vehicles is acceptable in addition to some helpers like `motorvehicles` and `all`.
+- allcore: 
+   - `false` (default): Only nodes that are relevant will be converted to vertices.
+   - `true`: All nodes in a routable way will be converted to vertices.
 
 Example: `... --create-routerdb vehicles=all`
 
@@ -98,3 +101,10 @@ Adds a contracted version of the routing network to the router db.
 
 Example: `... --contract car ...`
 
+#### --write-routerdb-shape
+
+Writes a routable shapefile based on the current routerdb. It uses original OSM node id's if the `allcore=true` option was used in `--create-routerdb`.
+
+- (default): The path to the shapefile without the file extension.
+
+Example: `--write-routerdb-shape someshapefile\someshapefile` results in a shapefile and dbf file in `someshapefile` with the name `someshapefile.shp`.
