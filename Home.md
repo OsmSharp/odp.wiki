@@ -93,6 +93,16 @@ Reads a routerdb from disk.
 
 Example: `--read-routerdb somefile.routing ...`
 
+#### --optimize
+
+Optimizes the current routerdb by:
+-  Removing edges with length 0. 
+-  Removing vertices with only two vertices. 
+
+This options is only useful when using the `allcore=true` option in `--create-routerdb`. Otherwise these optimizations are already done while creating the router db.
+
+Example: `... --optimize ...`
+
 #### --contract
 
 Adds a contracted version of the routing network to the router db.
