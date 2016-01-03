@@ -96,5 +96,5 @@ Adds a contracted version of the routing network to the router db.
 
 - (default): The vehicle to contract for. Only one individual vehicle is allowed.
 
-Example: `--contract car`
+Example: `... --contract car ...`
 
