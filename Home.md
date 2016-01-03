@@ -38,7 +38,7 @@ Reads an OSM-XML file and converts to to an OSM-data stream.
 
 - (default): The path to the OSM-XML file to read from.
 
-Example: `--read-xml somefile.osm`
+Example: `--read-xml somefile.osm ...`
 
 #### --write-xml
 
@@ -46,7 +46,7 @@ Write an OSM-data stream to and OSM-XML file.
 
 - (default): The path to the OSM-XML file to write to.
 
-Example: `--write-xml somefile.osm`
+Example: `... --write-xml somefile.osm`
 
 #### --read-pbf
 
@@ -54,7 +54,7 @@ Reads an OSM-PBF file and converts to to an OSM-data stream.
 
 - (default): The path to the OSM-PBF file to read from.
 
-Example: `--read-pbf somefile.osm.pbf`
+Example: `--read-pbf somefile.osm.pbf ...`
 
 #### --write-pbf
 
@@ -62,7 +62,7 @@ Write an OSM-data stream to and OSM-PBF file.
 
 - (default): The path to the OSM-PBF file to write to.
 
-Example: `--write-pbf somefile.osm.pbf`
+Example: `... --write-pbf somefile.osm.pbf`
 
 ### Read/write/create routing data
 
@@ -72,7 +72,7 @@ Creates a routerdb using the current OSM-data stream for the given vehicles.
 
 - vehicles: The vehicles to create the router db for. Any comma-seperated list of vehicles is acceptable in addition to some helpers like `motorvehicles` and `all`.
 
-Example: `--read-pbf somefile.osm.pbf --create-routerdb vehicles=all`
+Example: `... --create-routerdb vehicles=all`
 
 #### --write-routerdb
 
@@ -88,4 +88,4 @@ Reads a routerdb from disk.
 
 - (default): The file to read the routerdb from.
 
-Example: `--read-routerdb somefile.routing.`
+Example: `--read-routerdb somefile.routing ...`
