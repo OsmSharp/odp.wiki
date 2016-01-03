@@ -42,7 +42,7 @@ Example: `--read-xml somefile.osm ...`
 
 #### --write-xml
 
-Write an OSM-data stream to and OSM-XML file.
+Writes an OSM-data stream to and OSM-XML file.
 
 - (default): The path to the OSM-XML file to write to.
 
