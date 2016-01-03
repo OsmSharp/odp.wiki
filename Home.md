@@ -30,6 +30,8 @@ Download the latest release from the release page in this repo or download the d
 
 All supported switches and options are documented here. A switch basically has an input type and output type. Types can be an input or output file, OSM-data or a router db.
 
+### Read/write OSM data
+
 #### --read-xml
 
 Reads an OSM-XML file and converts to to an OSM-data stream.
@@ -61,3 +63,13 @@ Write an OSM-data stream to and OSM-PBF file.
 - (default): The path to the OSM-PBF file to write to.
 
 Example: `--write-pbf somefile.osm.pbf`
+
+### Read/write/create routing data
+
+#### --create-routerdb
+
+Creates a routerdb using the current OSM-data stream for the given vehicles.
+
+- vehicles: The vehicles to create the router db for. Any comma-seperated list of vehicles is acceptable in addition to some helpers like 'motorvehicles' and 'all'.
+
+Example: '--read-pbf somefile.osm.pbf --create-routerdb vehicles=all'
