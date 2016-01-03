@@ -25,3 +25,15 @@ Create OsmSharp-routing file from an OSM-XML file, in this case for cars only:
 ## Download
 
 Download the latest release from the release page in this repo or download the daily build [here](http://osmsharp.com/sites/default/files/downloads/OsmSharpDataProcessor_v1.x_daily.zip).
+
+## Reference
+
+All supported switches and options are documented here. A switch basically has an input type and output type. Types can be an input or output file, OSM-data or a router db.
+
+#### --read-xml
+
+Reads an OSM-XML file and converts to to an OSM-data stream.
+
+- (default): The path to the OSM-XML file to read from.
+
+Example: `--read-xml somefile.osm`
