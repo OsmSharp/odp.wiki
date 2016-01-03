@@ -64,6 +64,10 @@ Write an OSM-data stream to and OSM-PBF file.
 
 Example: `... --write-pbf somefile.osm.pbf`
 
+#### --pr
+
+Writes progress information to the console containing the #nodes/ways/relations begin streamed per second.
+
 ### Read/write/create routing data
 
 #### --create-routerdb
