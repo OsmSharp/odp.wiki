@@ -37,3 +37,11 @@ Reads an OSM-XML file and converts to to an OSM-data stream.
 - (default): The path to the OSM-XML file to read from.
 
 Example: `--read-xml somefile.osm`
+
+#### --write-xml
+
+Write an OSM-data stream to and OSM-XML file.
+
+- (default): The path to the OSM-XML file to write to.
+
+Example: `--write-xml somefile.osm`
