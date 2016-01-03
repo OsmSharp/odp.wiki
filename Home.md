@@ -72,4 +72,13 @@ Creates a routerdb using the current OSM-data stream for the given vehicles.
 
 - vehicles: The vehicles to create the router db for. Any comma-seperated list of vehicles is acceptable in addition to some helpers like 'motorvehicles' and 'all'.
 
-Example: '--read-pbf somefile.osm.pbf --create-routerdb vehicles=all'
+Example: `--read-pbf somefile.osm.pbf --create-routerdb vehicles=all`
+
+#### --write-routerdb
+
+Writes a routerdb to disk in a format that can be loaded later by OsmSharp or by using `--read-routerdb`.
+
+- (default): The file to write the routerdb to.
+
+Example: `... --write-routerdb somefile.routing`
+
