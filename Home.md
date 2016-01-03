@@ -97,7 +97,7 @@ Example: `--read-routerdb somefile.routing ...`
 
 Optimizes the current routerdb by:
 -  Removing edges with length 0. 
--  Removing vertices with only two vertices. 
+-  Removing vertices with only two neighbours when it doesn't change the meaning of the network. 
 
 This options is only useful when using the `allcore=true` option in `--create-routerdb`. Otherwise these optimizations are already done while creating the router db.
 
