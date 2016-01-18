@@ -12,7 +12,7 @@ Basic supported features are:
 
 Basic example converting from OSM-PBF to OSM-XML:
 
-`odp --read-pbf somefile.xml.pbf --write-xml somefile.osm`
+`odp --read-pbf somefile.osm.pbf --write-xml somefile.osm`
 
 Merge two files together:
 
