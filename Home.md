@@ -128,11 +128,3 @@ Adds a contracted version of the routing network to the router db.
 - (default): The vehicle to contract for. Only one individual vehicle is allowed.
 
 Example: `... --contract car ...`
-
-#### --write-routerdb-shape
-
-Writes a routable shapefile based on the current routerdb. It uses original OSM node id's if the `allcore=true` option was used in `--create-routerdb`.
-
-- (default): The path to the shapefile without the file extension.
-
-Example: `--write-routerdb-shape someshapefile\someshapefile` results in a shapefile and dbf file in `someshapefile` with the name `someshapefile.shp`.
